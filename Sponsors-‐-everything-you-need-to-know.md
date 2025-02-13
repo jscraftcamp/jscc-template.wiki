@@ -26,7 +26,31 @@ We have used different templates to approach sponsors in the past.
 ...
 
 3. Prior sponsors:
-...
+
+Example #1:
+<blockquote> Hoffe Dir geht's gut. Ich melde mich im Auftrag des JSCraftCamp Orga teams. Nun ist es mal wieder soweit, und ich wollte mal nachfragen, ob **Name der Firma** nicht wieder Lust hat etwas zu sponsorn beim JSCraftCamp? Es gibt viele Optionen für viele Geldbeutel, die ihr gerne hier findet: [Sponsor Options](https://github.com/orgs/jscraftcamp/projects/7/views/1). 
+
+Als Sponsor sind natürlich auch Plätze für fünf eurer Personen reserviert und einiges anderes, Details könnt ihr hier nachlese: [Sponsoring Details](https://jscraftcamp.org/sponsoring/). Würde uns sehr freuen, wenn es dieses Jahr auch wieder klappt mit einem Sponsoring von **Name der Firma**. Letztes Jahr kamen die Shirts ja echt gut an, soweit ich das mitbekam.
+</blockquote>
+
+Example #2:
+<blockquote>Gute Nachrichten: Das JSCraftCamp ist zurück! Es wird am **Datum** endlich wieder stattfinden! Vor-Ort mit echten Menschen: [JS Craft Camp](https://www.jscraftcamp.org/).
+
+Wir schreiben Euch an, weil ihr uns in der Vergangenheit schon als Sponsor unterstützt habt. Auch dieses Jahr haben wir wieder verschiedene [Sponsor Items](https://github.com/orgs/jscraftcamp/projects/7) in unterschiedlichen Preisbereichen zur Verfügung und würden uns sehr freuen, wenn ihr wieder dabei wärt.
+
+Hier ein paar der Möglichkeiten/Benefits:
+- Bis zu 3 vorregistrierte Teilnehmerplätze für Vertreter.
+- Logo und Link auf der JSCraftCamp-Website.
+- Euer Firmenname wird während der Konferenz mehrfach erwähnt.
+- Es ist ein OpenSpace - bringt Vorträge, die euch wichtig sind, in die Community.
+- Sponsoren werden über den offiziellen JSCC-Twitter-Account bekannt gegeben.
+- Euer Aufsteller auf dem Event sorgt für Sichtbarkeit.
+- Hängt Jobangebote an die Litfaßsäule, wo 80 hochmotivierte Entwickler einen Blick darauf werfen können. 
+
+Wir freuen uns auch dieses Jahr wieder von Euch zu hören,
+
+Das JSCraftCamp-Orga-Team
+</blockquote>
 
 If you are affiliated with a company as an orga-member: Use your personal relationship to get support for the conference. It will always be better than sending an email template to someone. It's also helpful if they at least support you by allowing you an extra day off for organizing, etc.
 
