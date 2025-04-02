@@ -17,4 +17,6 @@ Here is general information about the Codecentric Plaza venue for catering optio
 
 * [Dr. Drooly](https://www.doctordrooly.de/): Casual nook specializing in plant-based pizzas made with fermented dough & cashew Parmesan. Pizza delivery through Wolt
 
-* L'Angolo della Pizza: Italian restaurant with pizza delivery through Wolt
+* [L'Angolo della Pizza](https://www.langolo-della-pizza.de/): Italian restaurant with pizza delivery through Wolt
+
+* Bread rolls and pretzels available for order (1-2 days in advance) through cafe in plaza center next to Rewe.
