@@ -1,6 +1,6 @@
 ### HISTORY
 
-In 2024 there was an incident in which a few participants where late to registration, and we had almost run out of participation slots. So the goal of this document is to share some knowledge and suggestions on how you might want to mitigate future situations.
+In 2024 there was an incident in which a few participants were late to registration, and we had almost run out of participation slots. So the goal of this document is to share some knowledge and suggestions on how you might want to mitigate future situations.
 
 ### SUGGESTIONS
 
