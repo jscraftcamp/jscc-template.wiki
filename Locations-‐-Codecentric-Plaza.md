@@ -12,3 +12,11 @@ Here is general information about the Codecentric Plaza venue for catering optio
 * [Dean and David](https://deananddavid.com/): Du kannst auch per Wolt bestellen.
 
 * [Lekkerei](https://lekkerei.de/): Catering company that can support large events.
+
+* Solo Italia: Pizza delivery through Wolt
+
+* Dodo Pizza: Pizza delivery through Wolt
+
+* Dr. Drooly: Pizza delivery through Wolt
+
+* L'Angolo della Pizza: Pizza delivery through Wolt
