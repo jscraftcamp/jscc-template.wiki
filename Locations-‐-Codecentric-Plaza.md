@@ -13,10 +13,8 @@ Here is general information about the Codecentric Plaza venue for catering optio
 
 * [Lekkerei](https://lekkerei.de/): Catering company that can support large events.
 
-* Solo Italia: Pizza delivery through Wolt
+* [Solo Italia](https://www.solo-italia.de/): Trattoria Pizzabar with pizza delivery through Wolt
 
-* Dodo Pizza: Pizza delivery through Wolt
+* [Dr. Drooly](https://www.doctordrooly.de/): Casual nook specializing in plant-based pizzas made with fermented dough & cashew Parmesan. Pizza delivery through Wolt
 
-* Dr. Drooly: Pizza delivery through Wolt
-
-* L'Angolo della Pizza: Pizza delivery through Wolt
+* L'Angolo della Pizza: Italian restaurant with pizza delivery through Wolt
