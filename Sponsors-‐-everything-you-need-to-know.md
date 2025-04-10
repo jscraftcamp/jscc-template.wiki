@@ -1,11 +1,12 @@
 ## Why do we need sponsors?
-Even though we're organizing this (un-)conference in our spare time and do not receive any money for it, we need to have sponsors for various things:
+JSCC is a (un-)conference, led by volunteers working in their spare time for free. We do not charge fees for attendance and therefore have no "revenue" to support all the things needed to run a conference well. As such, we need to have sponsors for various things such as:
 
 - Location and on-site support
 - Food and drinks
-- Chairs, Post-its, pens, beamer, tech, board games, ...
-- Swag to remember it (= marketing for the next time) (T-Shirts, Lanyards, Stickers, ...)
-- Miscellaneous costs (snacks, ice cream, ...)
+- Coffee (very important!)
+- Office supplies like post-its, pens, beamer, board games, ...
+- Swag to remember it (= marketing for the next time) (T-Shirts, lanyards, stickers, ...)
+- Unforseen costs (snacks, ice cream, ...)
 
 ## Timeline for finding sponsors:
 
@@ -54,6 +55,6 @@ Das JSCraftCamp-Orga-Team
 
 If you are affiliated with a company as an orga-member: Use your personal relationship to get support for the conference. It will always be better than sending an email template to someone. It's also helpful if they at least support you by allowing you an extra day off for organizing, etc.
 
-### Word of advice
+## Words of advice
 
 Looking for sponsors can be a frustrating task and feel like a chicken and egg problem: Companies want to sponsor successful conferences with lots of attendees. People only want to participate if they see a lot of support for this conference. From our experience, as long as you have a few dedicated members, who keep pushing the conference forward, it will work out.
